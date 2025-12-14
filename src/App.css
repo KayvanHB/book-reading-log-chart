@@ -1,0 +1,39 @@
+#main-content {
+  min-height: calc(100vh - 64px);
+  /* 64px is an estimate for the navigation bar height */
+  display: flex;
+  flex-direction: column;
+}
+.navigation-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 100;
+  background: #e5e7eb;
+  border-top: 1px solid #cbd5e1;
+  padding: 0.15rem 0 0.1rem 0;
+}
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 1rem 0;
+  text-align: center;
+}
+
+/* Full-page soft gradient background */
+html, body {
+  min-height: 100%;
+}
+body {
+  background-attachment: fixed;
+  color: #0f172a;
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
